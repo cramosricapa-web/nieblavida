@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIEBLAVIDA – Ficha de trazabilidad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: claro y cercano, de feria estudiantil, con datos serios
+   IDEA: la placa de trazabilidad que cuelga del poste del módulo
+   PICTURE: la gota con nube del logo y el recorrido del agua en 8 etapas
+   COLOUR/TYPE: azul neblina #0B3C5D, cielo #4FC3E8, verde loma #3FA34D; Poppins + Inter
+   LAYOUT: una columna para celular; bandas a todo el ancho */
+:root{color-scheme:light dark;--bg:light-dark(#F4F9FC,#08202F);--card:light-dark(#fff,#0F2E42);--ink:light-dark(#1F2A36,#E6F1F7);--mute:light-dark(#4A5A6A,#A9C2D1);--navy:#0B3C5D;--sky:#4FC3E8;--blue:light-dark(#1D7CA8,#6FCDEE);--green:light-dark(#2E7D32,#7ED38A);--line:light-dark(#D5E6EE,#1E4660)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Poppins,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:24px;color:var(--blue);margin-bottom:14px}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}.wrap{max-width:760px;margin:0 auto}
+.card{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:#0B3C5D;color:#fff;text-align:center}
+.hero svg{width:120px;height:120px}
+.hero h1{font-size:clamp(40px,9vw,64px);font-weight:800;letter-spacing:2px;margin-top:8px}
+.tag{font-family:Poppins,sans-serif;font-style:italic;color:#4FC3E8;font-size:20px;margin:6px 0 16px}
+.ptitle{font-size:15px;color:#CFE8F4;max-width:640px;margin:0 auto}
+.note{display:inline-block;margin-top:16px;background:#1D7CA8;color:#fff;font-size:13px;padding:6px 12px;border-radius:999px}
+</style>
+<header class="band hero">
+  <svg viewBox="0 0 400 400" aria-hidden="true">
+    <defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FC3E8"/><stop offset="1" stop-color="#0B5C8A"/></linearGradient></defs>
+    <circle cx="200" cy="200" r="195" fill="#fff"/>
+    <path d="M200 95C200 95 110 205 110 262C110 315 150 350 200 350C250 350 290 315 290 262C290 205 200 95 200 95Z" fill="url(#d)"/>
+    <path d="M95 150C70 150 62 118 85 108C82 80 118 68 135 88C148 58 200 60 205 98C230 92 245 118 230 135C240 150 222 160 210 155Z" fill="#E8F4F8" stroke="#0B3C5D" stroke-width="6"/>
+    <path d="M175 225Q200 200 225 225M200 210L200 290M200 250Q175 245 170 225M200 265Q228 262 232 240" stroke="#7ED957" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </svg>
+  <h1>NIEBLAVIDA</h1>
+  <p class="tag">Agua que nace de la neblina</p>
+  <p class="ptitle">Aplicación del cálculo integral en la estimación del volumen de agua captada por el sistema atrapanieblas NIEBLAVIDA, con riego por goteo reciclado y trazabilidad QR, para asentamientos humanos de las lomas de Villa María del Triunfo, Lima</p>
+  <span class="note">Ficha de trazabilidad · prototipo de feria 2026</span>
+</header>
+
+<style>
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kv div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kv b{display:block;font-family:Poppins,sans-serif;font-size:20px;color:var(--blue)}
+.kv span{font-size:14px;color:var(--mute)}
+@media(max-width:420px){.kv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Datos del módulo</h2>
+  <div class="kv">
+    <div><b>NV-PROTO-01</b><span>Código del módulo (prototipo)</span></div>
+    <div><b>Lomas de VMT</b><span>Ubicación propuesta: Villa María del Triunfo, Lima</span></div>
+    <div><b>24 m²</b><span>Malla raschel al 35 %, en dos postes de 6 m</span></div>
+    <div><b>1 100 L</b><span>Tanque de almacenamiento con filtro de arena y grava</span></div>
+  </div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Poppins,sans-serif;font-weight:800;color:#fff}
+.steps p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.steps strong{font-size:17px}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Recorrido del agua</h2>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<style>
+.calc{background:#0B3C5D;color:#fff}
+.calc h2{color:#4FC3E8}
+.eq{font-family:'Times New Roman',serif;font-style:italic;font-size:clamp(24px,6vw,34px);text-align:center;margin:8px 0 16px}
+.fig{position:relative;min-height:220px;background:rgba(255,255,255,.06);border-radius:14px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;text-align:center}
+.res b{display:block;font-family:Poppins,sans-serif;font-size:clamp(20px,5vw,28px);color:#4FC3E8;white-space:nowrap}
+.res span{font-size:13px;color:#CFE8F4}
+.calc p{color:#CFE8F4;font-size:15px}
+</style>
+<section class="band calc"><div class="wrap">
+  <h2>Cálculo integral del volumen captado</h2>
+  <p>La neblina es más densa en la madrugada. Por eso el volumen diario se obtiene integrando el rendimiento horario r(t) de la malla:</p>
+  <div class="eq">V = A ∫<sub>0</sub><sup>24</sup> r(t) dt ≈ 64.8 L</div>
+  <div class="fig"><svg id="chart" role="img" aria-label="Curva del rendimiento horario r(t), con máximo a las 6:00 y mínimo a las 18:00"></svg></div>
+  <div class="res">
+    <div><b>64.8 L</b><span>por día</span></div>
+    <div><b>1 944 L</b><span>por mes</span></div>
+    <div><b>≈ 17 días</b><span>para llenar el tanque</span></div>
+  </div>
+  <p>Modelo: r(t) = 0.1125 + 0.10·cos(2π(t − 6)/24) L/m²·h, calibrado con mediciones de 2.5–2.9 L/m² al día en las lomas de Villa María del Triunfo; A = 24 m².</p>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.empty td{color:var(--mute);font-style:italic}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Materiales</h2>
+  <div class="card scroll"><table>
+    <thead><tr><th>Componente</th><th>Especificación</th></tr></thead>
+    <tbody id="mats"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Registro de mantenimiento y captación</h2>
+  <p style="margin-top:0;color:var(--mute)">Cada visita mensual se anota aquí: fecha, litros captados, estado de la malla y del filtro, y responsable. El prototipo aún no tiene registros.</p>
+  <div class="card scroll"><table>
+    <thead><tr><th>Fecha</th><th>Litros captados</th><th>Malla / filtro</th><th>Responsable</th></tr></thead>
+    <tbody><tr class="empty"><td colspan="4">Sin registros: se llenará después de la instalación.</td></tr></tbody>
+  </table></div>
+</div></section>
+
+<style>
+.nino{background:light-dark(#FDF1E1,#2B2110)}
+.nino h2{color:light-dark(#A65A00,#F2A541)}
+.team{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;padding:0;list-style:none}
+.team li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+footer{background:#0B3C5D;color:#CFE8F4;font-size:14px;text-align:center}
+</style>
+<section class="band nino"><div class="wrap">
+  <h2>Ante El Niño Costero 2026–2027</h2>
+  <p style="margin:0">Con El Niño el mar se calienta y la neblina puede disminuir, mientras aumentan las lluvias y el riesgo de huaicos y cortes de agua, como los de 2017. El tanque de NIEBLAVIDA funciona como reserva propia de la comunidad, y la misma malla y canaleta también captan llovizna y lluvia.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Equipo NIEBLAVIDA</h2>
+  <ul class="team">
+    <li>Diego Allca</li><li>Edu Morales Millan</li><li>Amed Palomino Castro</li><li>Dreysi Pomachagua Mora</li><li>Cintya Ramos Ricapa</li>
+  </ul>
+  <p style="margin:0;color:var(--mute)">Ingeniería Industrial, IV ciclo · Universidad César Vallejo<br>Asesor: Dr. Ing. Luis Alfredo Zuñiga Fiestas<br>Contacto: cintyaramos@ucvvirtual.edu.pe</p>
+</div></section>
+
+<footer class="band">Feria de Emprendimiento, Innovación y Tecnología 2026 · ODS 6 · ODS 11 · ODS 13</footer>
+
+<script>
+{
+const steps = [
+  ['Estudio de sitio', 'Se mide altitud, viento y neblina con un neblinómetro antes de instalar.', '#9FD3EA', '#0B3C5D'],
+  ['Compra de materiales', 'Malla, postes, canaleta, filtro y tanque de proveedores registrados.', '#4FC3E8', '#0B3C5D'],
+  ['Instalación', 'Postes, malla de 24 m² y canaleta orientados hacia el mar.', '#1D7CA8', '#fff'],
+  ['Captación', 'Las gotas de neblina chocan con la malla y caen a la canaleta.', '#0B5C8A', '#fff'],
+  ['Filtrado', 'Arena y grava retienen polvo e impurezas.', '#0B3C5D', '#fff'],
+  ['Almacenamiento', 'El agua se guarda en el tanque de 1 100 L.', '#2A6F97', '#fff'],
+  ['Riego por goteo', 'Botellas PET recicladas riegan el biohuerto comunitario.', '#3FA34D', '#fff'],
+  ['Registro y mantenimiento', 'Cada mes se anotan los litros captados y el estado del módulo en esta ficha.', '#2E7D32', '#fff'],
+];
+document.getElementById('steps').innerHTML = steps.map((s, i) =>
+  `<li><div class="num" style="background:${s[2]};color:${s[3]}">${i + 1}</div><div><strong>${s[0]}</strong><p>${s[1]}</p></div></li>`).join('');
+
+const mats = [
+  ['Malla captadora', 'Malla raschel al 35 %, 8 × 3 m (24 m²)'],
+  ['Estructura', '2 postes de eucalipto de 6 m, cables y tensores'],
+  ['Conducción', 'Canaleta de PVC y manguera'],
+  ['Filtro', 'Capas de grava y arena'],
+  ['Almacenamiento', 'Tanque de polietileno de 1 100 L con tapa'],
+  ['Riego', 'Goteo con botellas PET recicladas y manguera'],
+  ['Trazabilidad', 'Placa con código QR en el poste'],
+];
+document.getElementById('mats').innerHTML = mats.map(m => `<tr><td><strong>${m[0]}</strong></td><td>${m[1]}</td></tr>`).join('');
+
+const s = document.getElementById('chart');
+const r = t => 0.1125 + 0.10 * Math.cos(2 * Math.PI * (t - 6) / 24);
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight, p = {l: 40, r: 14, t: 16, b: 30};
+  const x = t => p.l + t / 24 * (W - p.l - p.r), y = v => H - p.b - v / 0.24 * (H - p.t - p.b);
+  let d = '', area = `M${x(0)},${y(0)}`;
+  for (let i = 0; i <= 96; i++) { const t = i / 4; d += (i ? 'L' : 'M') + x(t).toFixed(1) + ',' + y(r(t)).toFixed(1); area += `L${x(t).toFixed(1)},${y(r(t)).toFixed(1)}`; }
+  area += `L${x(24)},${y(0)}Z`;
+  const ticks = (W < 520 ? [0, 6, 12, 18, 24] : [0, 3, 6, 9, 12, 15, 18, 21, 24]).map(h =>
+    `<text x="${x(h)}" y="${H - 10}" fill="#CFE8F4" font-size="11" text-anchor="middle">${h}:00</text>`).join('');
+  s.innerHTML = `<path d="${area}" fill="#4FC3E8" opacity=".3"/><path d="${d}" fill="none" stroke="#4FC3E8" stroke-width="3"/>
+    <line x1="${p.l}" x2="${W - p.r}" y1="${y(0)}" y2="${y(0)}" stroke="#CFE8F4" opacity=".5"/>${ticks}
+    <text x="${x(6)}" y="${y(r(6)) - 6}" fill="#fff" font-size="12" text-anchor="middle">máximo 6:00</text>
+    <text x="8" y="${p.t + 4}" fill="#CFE8F4" font-size="11">r(t)</text>`;
+};
+const ro = new ResizeObserver(draw); ro.observe(s);
+}
+</script>
+</body>
+</html>
